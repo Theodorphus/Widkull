@@ -36,7 +36,7 @@ export async function POST(request: NextRequest) {
 
     const { namn, email, telefon, foretag, orgnr, amne, meddelande } = result.data
 
-    const recipient = process.env.RESEND_TO_OVERRIDE ?? BUSINESS.email
+    const recipient = process.env.RESEND_TO_OVERRIDE ?? BUSINESS.contactInbox
 
     const { error: sendError } = await getResend().emails.send({
       from: process.env.RESEND_FROM ?? 'onboarding@resend.dev',
