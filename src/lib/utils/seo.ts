@@ -36,7 +36,8 @@ export function generateServiceMetadata({
   const url = `${baseUrl}/${slug}`
 
   return {
-    title: `${title} | ${BUSINESS.name}`,
+    // Layoutens mall ("%s | Wildkull Payroll AB") lägger till företagsnamnet.
+    title,
     description,
     metadataBase: new URL(baseUrl),
     alternates: {

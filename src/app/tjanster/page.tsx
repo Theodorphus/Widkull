@@ -11,7 +11,7 @@ import { serviceIcons } from '@/lib/data/serviceIcons'
 import { BUSINESS } from '@/lib/data/business'
 
 export const metadata: Metadata = {
-  title: 'Våra tjänster | Lönehantering, interim & rådgivning',
+  title: 'Tjänster: lönekonsult, lönehantering & interim',
   description:
     'Lönehantering, effektivisering och interimskonsult. Flexibla lönelösningar för företag och organisationer.',
   alternates: {

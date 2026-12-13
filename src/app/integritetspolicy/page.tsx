@@ -7,7 +7,7 @@ import { MaskText } from '@/components/memorial/MemReveal'
 import { BUSINESS } from '@/lib/data/business'
 
 export const metadata: Metadata = {
-  title: 'Integritetspolicy | Wildkull Payroll AB',
+  title: 'Integritetspolicy',
   description:
     'Så hanterar Wildkull Payroll AB dina personuppgifter när du kontaktar oss via webbplatsen. Vi värnar om din integritet och följer GDPR.',
   alternates: {

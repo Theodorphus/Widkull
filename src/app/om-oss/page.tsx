@@ -10,7 +10,7 @@ import { MaskText, MemReveal } from '@/components/memorial/MemReveal'
 import { BUSINESS } from '@/lib/data/business'
 
 export const metadata: Metadata = {
-  title: 'Om oss | Wildkull Payroll AB',
+  title: 'Om oss – Veronika Wildkull, senior lönekonsult',
   description:
     'Bakom Wildkull Payroll AB står Veronika Wildkull, senior lönekonsult. Lång erfarenhet av lön, HR och rådgivning, med en personlig och trygg kontakt.',
   alternates: {

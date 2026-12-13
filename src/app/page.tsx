@@ -8,9 +8,9 @@ import { PricingSection } from '@/components/home/PricingSection'
 import { CTABanner } from '@/components/home/CTABanner'
 
 export const metadata: Metadata = {
-  title: 'Wildkull Payroll AB | Lönehantering som skapar trygghet och frigör tid',
+  title: { absolute: 'Lönekonsult & lönehantering för företag | Wildkull Payroll AB' },
   description:
-    'Löneoutsourcing, affärsstöd med ekonomi och HR, interimstöd och effektivisering. Lönehantering med en personlig och erfaren lönekonsult.',
+    'Löneoutsourcing, affärsstöd med ekonomi och HR, interimstöd och effektivisering. Behöver ni hjälp med lönerna? Anlita en personlig och erfaren lönekonsult.',
   alternates: {
     canonical: 'https://www.wildkullpayroll.se',
   },

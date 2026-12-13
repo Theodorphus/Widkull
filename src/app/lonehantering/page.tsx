@@ -7,9 +7,9 @@ import { generateServiceMetadata } from '@/lib/utils/seo'
 const SLUG = 'lonehantering'
 
 export const metadata: Metadata = generateServiceMetadata({
-  title: 'Lönehantering',
+  title: 'Lönehantering – anlita en lönekonsult',
   description:
-    'Outsourca hela eller delar av er lönehantering till en erfaren lönekonsult. Trygg, korrekt och i tid, varje månad.',
+    'Hjälp med lönerna? Outsourca hela eller delar av er lönehantering till en erfaren lönekonsult. Trygg, korrekt och i tid, varje månad.',
   slug: SLUG,
   imageSrc: '/images/og/wildkull-og.png',
 })

@@ -7,7 +7,7 @@ import { generateServiceMetadata } from '@/lib/utils/seo'
 const SLUG = 'effektivisering'
 
 export const metadata: Metadata = generateServiceMetadata({
-  title: 'Effektivisering',
+  title: 'Effektivisera löneprocessen med en lönekonsult',
   description:
     'Vi hjälper er att modernisera och effektivisera löneprocessen med bättre rutiner, rätt systemstöd och färre fel.',
   slug: SLUG,

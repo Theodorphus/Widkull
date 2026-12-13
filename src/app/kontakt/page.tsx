@@ -8,7 +8,7 @@ import { MaskText, MemReveal } from '@/components/memorial/MemReveal'
 import { BUSINESS } from '@/lib/data/business'
 
 export const metadata: Metadata = {
-  title: 'Kontakt | Boka ett möte | Wildkull Payroll AB',
+  title: 'Kontakt – boka möte med en lönekonsult',
   description:
     'Boka ett kostnadsfritt möte med Wildkull Payroll AB. Berätta om era behov inom lön så återkommer vi snabbt.',
   alternates: {
